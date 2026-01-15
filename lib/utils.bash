@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-GH_REPO="https://github.com/grpc/grpc-swift"
+GH_REPO="https://github.com/finco-services/grpc-swift"
 TOOL_NAME="protoc-gen-grpc-swift"
 TOOL_TEST_GEN_SWIFT="protoc-gen-swift --version"
 TOOL_TEST_GEN_GRPC_SWIFT="protoc-gen-grpc-swift --version"
